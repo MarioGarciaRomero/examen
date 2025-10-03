@@ -1,0 +1,142 @@
+    1  [200~ls -al ~/.ssh
+    2  ssh-keygen -t ed25519 -C "mario.garciaromero@tajamar365.com"
+    3  cat ~/.ssh/id_ed25519.pub
+    4  ssh -T git@github.com
+    5  mkdir bidata_pipeline_project/
+    6  cd  bidata_pipeline_project/
+    7  mkdir data/raw/streaming
+    8  rmdir bidata_pipeline_project
+    9  rmdir bidata_pipeline_project/
+   10  cd .
+   11  cd ..
+   12  rmdir bidata_pipeline_project/
+   13  mkdir bigdata_pipeline_project -p  bigdata_pipeline_project
+   14  tree
+   15  ls -l
+   16  cd  bigdata_pipeline_project
+   17  tree
+   18  ls -R
+   19  cd ..
+   20  rmdir bidata_pipeline_project/
+   21  rmdir bigdata_pipeline_project/
+   22  mkdir bigdata_pipeline_project/data/raw/streaming
+   23  mkdir bigdata_pipeline_project
+   24  cd  bigdata_pipeline_project
+   25  mkdir data/raw/streaming batch
+   26  mkdir -p data/raw/streaming batch
+   27  ls -R
+   28  cd .
+   29  cd ..
+   30  ls -R
+   31  rmdir bigdata_pipeline_project/
+   32  rm -r bigdata_pipeline_project
+   33  mkdir bidgata_pipeline_project
+   34  cd bigdata_pipeline_project
+   35  rmdir  bidgata_pipeline_project
+   36  mkdir  bigdata_pipeline_project
+   37  cd bigdata_pipeline_project/
+   38  mkdir data
+   39  cd data
+   40  mkdir raw
+   41  mkdir processed
+   42  mkdir archive
+   43  ls -R
+   44  cd ..
+   45  ls -R
+   46  mkdir etl/pipelines
+   47  mkdir etl
+   48  mkdir pipelines
+   49  mkdir notebooks
+   50  mkdir src
+   51  mkdir config schemas logs tests outputs
+   52  ls -R
+   53  cd data
+   54  ls -R
+   55  cd raw
+   56  mkdir streaming batch
+   57  ls -R
+   58  cd ..
+   59  cd processed/
+   60  mkdir bronze silver gold
+   61  cd ..
+   62  cd ..
+   63  ls -R
+   64  cd etl
+   65  ls -R
+   66  mkdir extract transform load
+   67  ls -R
+   68  cd ..
+   69  cd pipelines/
+   70  mkdir airflow spark
+   71  cd ..
+   72  cd notebooks/
+   73  cd ..
+   74  mkdir src/ingestion quality utils
+   75  ls -R
+   76  rm -r src
+   77  mkdir src
+   78  mkdir src/ingestion src/quality src/ utils
+   79  cd src
+   80  mkdir ingestion
+   81  rm -r src
+   82  ls -R
+   83  mkdir utils
+   84  cd ..
+   85  ls -R
+   86  mkdir outputs
+   87  touch README.md
+   88  echo README.md 
+   89  echo README.md "# Big Data Pipeline Project - Data Engineering"
+   90  touch requirements.txt
+   91  echo README.md "pyspark, apache-airflow, kafka-python, pandas, pyarrow"
+   92  echo README.md "# Big Data Pipeline Project - Data Engineering"
+   93  echo requirements.txt "pyspark, apache-airflow, kafka-python, pandas, pyarrow"
+   94  touch .gitignore
+   95  echo .gitignore ".pyc , __pycache__/ , logs/ , .log"
+   96  cd config/
+   97  touch database.yaml
+   98  touch spark.conf
+   99  cd data/
+  100  cd ..
+  101  cd data/raw/batch/
+  102  touch sales_2024_Q1.csv sales_2024_Q2.csv 
+  103   
+  104  ls -R
+  105  touch customers.json
+  106  cd ..
+  107  cd streaming/
+  108  touch events_01.json events_02.json
+  109  cd ..
+  110  cd ..
+  111  cd ..
+  112  cd logs/
+  113  touch pipeline_2024-01-15.log pipeline_2024-02-20.log
+  114   
+  115  cat pipeline_2024-01-15.log ""
+  116  cat pipeline_2024-01-15.log "[200~[INFO] ETL Pipeline started"
+  117  echo pipeline_2024-01-15 [INFO] ETL Pipeline started
+  118  [INFO] Processing 500,000 records
+  119  [SUCCESS] Pipeline completed
+  120  echo pipeline_2024-01-15 "[INFO] ETL Pipeline started
+[INFO] Processing 500,000 records
+[SUCCESS] Pipeline completed"
+  121  cd ..
+  122  find .csv
+  123  find ".csv"
+  124  find "*.csv"
+  125  cp data/raw/batch/sales_2024_Q1.csv data/processed/bronze/
+  126  cp data/processed/bronze/sales_2024_Q1.csv data/processed/silver/
+  127  mv data/processed/silver//sales_2024_Q1.csv sales_2024_Q1_validated.csv
+  128  ls -R data/processed/bronze/
+  129  ls -R data/processed/silver/
+  130  ls -R data/archive/
+  131  git init
+  132  git add .
+  133  git commit -m ""Initial commit: Big Data project structure"
+;
+
+
+  134  git commit -m ""Initial commit: Big Data project structure"
+  135  git status
+  136  git commit -m "Initial commit: Big Data project structure"
+  137  history > historial_linux.txt
